@@ -4,15 +4,16 @@
   const links = [["index.html","Home"],["about.html","About"],["service.html","Services"],
     ["hackpage.html","Page Recovery"],["allsocialissu.html","All Social Issues"],
     ["fanpage.html","Fan Page Verified"],["metasubscription.html","Meta Subscription"],
-    ["marketing.html","Marketing"],["quote.html","Get A Quote"],["contact.html","Contact"]];
+    ["marketing.html","Marketing"],["testimonial.html","Testimonials"],
+    ["quote.html","Get A Quote"],["contact.html","Contact"]];
   const wa = "https://wa.me/" + SITE_CONFIG.whatsapp;
   document.body.insertAdjacentHTML('afterbegin',
-    `<header><div class="nav"><a class="logo" href="index.html"><span>∞</span> CYBER <b>INFINITY</b></a>
+    `<header><div class="nav"><a class="logo" href="index.html"><img src="logo.png" alt="Cyber Infinity logo" onerror="this.remove()"> <span>∞</span> CYBER <b>INFINITY</b></a>
      <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('nav.links').classList.toggle('open')">☰</button>
      <nav class="links">${links.map(l=>`<a href="${l[0]}" class="${l[0]===page?'active':''}">${l[1]}</a>`).join('')}</nav></div></header>`);
   document.body.insertAdjacentHTML('beforeend',
     `<footer><div class="wrap"><div class="foot">
-      <div><a class="logo" href="index.html"><span>∞</span> CYBER <b>INFINITY</b></a>
+      <div><a class="logo" href="index.html"><img src="logo.png" alt="Cyber Infinity logo" onerror="this.remove()"> <span>∞</span> CYBER <b>INFINITY</b></a>
         <p style="margin-top:14px">Online security solutions, account recovery and social media marketing.</p></div>
       <div><h4>Get in touch</h4>
         <a href="${wa}" target="_blank" rel="noopener">WhatsApp: +880 1300-228105</a>
@@ -21,7 +22,7 @@
         <a href="${SITE_CONFIG.messenger}" target="_blank" rel="noopener">Messenger</a>
         <a href="${SITE_CONFIG.telegram}" target="_blank" rel="noopener">Telegram</a></div>
       <div><h4>Quick Links</h4><a href="about.html">About Us</a><a href="contact.html">Contact Us</a>
-        <a href="service.html">Our Services</a><a href="quote.html">Get A Quote</a></div>
+        <a href="service.html">Our Services</a><a href="testimonial.html">Testimonials</a><a href="quote.html">Get A Quote</a></div>
       <div><h4>Business Hours</h4>${SITE_CONFIG.hours.map(h=>`<p>${h[0]}<br><b style="color:var(--text)">${h[1]}</b></p>`).join('')}</div>
     </div><p style="margin-top:36px">© ${new Date().getFullYear()} Cyber Infinity, All Rights Reserved. Designed by Cyber Infinity.</p>
     <p style="font-size:.85rem">Cyber Infinity is an independent service provider and is not affiliated with Meta, Facebook, Instagram or Google. Recovery and verification support is provided through official, policy-compliant channels.</p>
